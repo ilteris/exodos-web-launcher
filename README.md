@@ -2,6 +2,8 @@
 
 Local browser launcher for a user-owned eXoDOS Lite library on macOS.
 
+![eXoDOS Web Launcher showing installed games](docs/assets/screenshot.png)
+
 This repository contains only the web UI and Python backend. It does not include
 eXoDOS game archives, extracted games, manuals, images, DOSBox binaries, or any
 other copyrighted game content.
